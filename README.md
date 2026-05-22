@@ -72,13 +72,3 @@ Pull requests são bem-vindos. Para mudanças maiores, abra uma issue primeiro d
 ## Licença
 
 Projeto sem licença definida — adicione uma `LICENSE` se desejar publicar.
-
----
-
-Se quiser, posso também:
-
-- traduzir os comentários do código para português
-- adicionar scripts úteis em `package.json` (ex.: `start`, `build`, `test`)
-- criar instruções de contribuição mais detalhadas
-
-Diga o que prefere que eu faça em seguida.
