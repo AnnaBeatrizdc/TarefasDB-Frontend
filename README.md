@@ -1,59 +1,84 @@
 # TODOapp
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.7.
+Aplicação de exemplo em Angular para gerenciar tarefas (TODO).
 
-## Development server
+Esta pequena aplicação demonstra conceitos básicos de uma lista de tarefas: criação de tarefas, itens associados a cada tarefa e marcação de conclusão. É útil como base para aprender Angular e TypeScript ou para servir como ponto de partida em projetos pessoais.
 
-To start a local development server, run:
+## Principais funcionalidades
+
+- Criar, editar e remover tarefas.
+- Adicionar itens (sub-tarefas) a uma tarefa.
+- Marcar itens e tarefas como concluídos.
+- Reload automático durante o desenvolvimento.
+
+## Tecnologias
+
+- Angular (projeto gerado com Angular CLI v21.2.7)
+- TypeScript
+- Vitest para testes unitários
+
+## Pré-requisitos
+
+- Node.js (recomenda-se versão LTS atual)
+- npm (ou yarn)
+
+## Como rodar (desenvolvimento)
+
+1. Instale dependências:
 
 ```bash
+npm install
+```
+
+2. Inicie o servidor de desenvolvimento:
+
+```bash
+npm start
+# ou
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Abra `http://localhost:4200/` no navegador. O aplicativo recarrega automaticamente ao modificar arquivos fonte.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Build para produção
 
 ```bash
-ng generate component component-name
+ng build --configuration production
+# ou, se houver script no package.json:
+npm run build
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Os artefatos serão gerados na pasta `dist/`.
+
+## Testes
+
+Executar testes unitários:
 
 ```bash
-ng generate --help
+npm test
 ```
 
-## Building
+## Estrutura do projeto (visão rápida)
 
-To build the project run:
+- `src/` — código-fonte da aplicação
+	- `app/` — módulos e componentes principais (`app.ts`, `app-module.ts`, `tarefa.ts`)
+	- `app/item/` — componente `item` com sua lógica e estilos
+- `angular.json` — configuração do workspace Angular
 
-```bash
-ng build
-```
+## Contribuição
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Pull requests são bem-vindos. Para mudanças maiores, abra uma issue primeiro descrevendo a proposta.
 
-## Running unit tests
+## Licença
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Projeto sem licença definida — adicione uma `LICENSE` se desejar publicar.
 
-```bash
-ng test
-```
+---
 
-## Running end-to-end tests
+Se quiser, posso também:
 
-For end-to-end (e2e) testing, run:
+- traduzir os comentários do código para português
+- adicionar scripts úteis em `package.json` (ex.: `start`, `build`, `test`)
+- criar instruções de contribuição mais detalhadas
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Diga o que prefere que eu faça em seguida.
